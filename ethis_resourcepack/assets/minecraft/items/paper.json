@@ -324,6 +324,13 @@
                     "type": "minecraft:model",
                     "model": "item/vivicropwantsyouagain"
                 }
+            },
+            {
+                "threshold": 47,
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "item/home"
+                }
             }
         ],
         "fallback": {
