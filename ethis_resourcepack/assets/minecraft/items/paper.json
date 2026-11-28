@@ -331,6 +331,13 @@
                     "type": "minecraft:model",
                     "model": "item/home"
                 }
+            },
+            {
+                "threshold": 48,
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "item/jimbojapse"
+                }
             }
         ],
         "fallback": {
