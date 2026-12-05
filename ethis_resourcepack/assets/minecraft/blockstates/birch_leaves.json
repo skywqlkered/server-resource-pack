@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/birch_leaves"
+      },
+      {
+        "model": "minecraft:block/seasons/birch_leaves_1"
+      },
+      {
+        "model": "minecraft:block/seasons/birch_leaves_2"
+      }
+    ]
+  }
+}
