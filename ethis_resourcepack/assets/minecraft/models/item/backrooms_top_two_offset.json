@@ -4,7 +4,7 @@
 	"textures": {
 		"0": "item/backrooms/stripped_bamboo_block",
 		"1": "item/backrooms/stripped_bamboo_block_top",
-		"particle": "item/backrooms/stripped_bamboo_block"
+		"particle": "item/backrooms/stripped_bamboo_block_top"
 	},
 	"elements": [
 		{
