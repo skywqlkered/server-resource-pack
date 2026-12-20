@@ -2,9 +2,8 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "item/backrooms/stripped_bamboo_block",
-		"1": "item/backrooms/stripped_bamboo_block_top",
-		"particle": "item/backrooms/stripped_bamboo_block"
+		"0": "item/backrooms/sulfur",
+		"particle": "item/backrooms/sulfur"
 	},
 	"elements": [
 		{
@@ -15,8 +14,8 @@
 				"east": {"uv": [0, 0, 16, 16], "texture": "#0"},
 				"south": {"uv": [0, 0, 16, 16], "texture": "#0"},
 				"west": {"uv": [0, 0, 16, 16], "texture": "#0"},
-				"up": {"uv": [0, 0, 16, 16], "texture": "#1"},
-				"down": {"uv": [0, 0, 16, 16], "texture": "#1"}
+				"up": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#0"}
 			}
 		}
 	],
