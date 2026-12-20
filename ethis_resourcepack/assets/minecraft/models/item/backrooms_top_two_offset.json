@@ -62,7 +62,7 @@
 	"display": {
 		"fixed": {
 			"rotation": [-90, 0, 0],
-			"translation": [0, -31.99, -16],
+			"translation": [0, -31.99, -48],
 			"scale": [2, 2, 2]
 		}
 	}
