@@ -58,6 +58,13 @@
                     "type": "minecraft:model",
                     "model": "item/backrooms_top_two_offset"
                 }
+            },
+            {
+                "threshold": 9,
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "item/backrooms_below_one"
+                }
             }
         ],
         "fallback": {
